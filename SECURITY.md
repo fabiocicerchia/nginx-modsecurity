@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-nginx-modsecurity` receives security fixes.
+Only the latest release of `nginx-modsecurity` receives security fixes.
 
 ## Reporting a vulnerability
 
