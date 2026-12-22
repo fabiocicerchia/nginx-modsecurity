@@ -3,3 +3,4 @@
 # Remove a line once the skeleton can express what the file does here.
 
 .github/workflows/ci.yml  # nginx version x flavour matrix that proves the CRS blocks
+.github/dependabot.yml  # removed on purpose: version updates stopped, maintained as-is
